@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+jspm_packages/
+
+# TypeScript cache/declaration files
+typings/
+
+# Compiled output
+# The default tsc output is usually 'dist' or 'build'
+# Adjust this based on your tsconfig.json "outDir"
+/dist
+/build
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+*.pid
+*.seed
+*.pid.lock
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.venv
+# keep production env file for commit (if required)
+!.env.production
+
+# Testing and coverage
+coverage/
+.nyc_output/
+lib-cov/
+
+# Editors and OS files
+.DS_Store           # macOS
+.eslintcache        # ESLint cache
+.vscode/            # Optional: ignore VS Code settings
+*.tgz               # Output of 'npm pack'
+.cache              # Parcel/other bundler cache
+.next/              # Next.js build output (if applicable)

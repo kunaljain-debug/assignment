@@ -1,0 +1,16 @@
+Build a working prototype that:                                                                                                                      
+     - Accepts a block of text as context                                                                                                               
+     - Lets the user ask questions related to the text one at a time                                                                                    
+     - Uses an LLM API to answer                                                                                                                        
+     - Clearly differentiates between:                                                                                                                  
+       - Answers grounded in the provided text (e.g., "Based on your text: ...")                                                                        
+       - Answers from general knowledge (e.g., "This isn't covered in your text, but generally: ...")    
+
+
+In the ui I should Have two input box: 
+one input box: one text block : user provided knowledge
+
+second input box: question 
+
+third is answer: get using llm
+
